@@ -28,6 +28,11 @@ Concepto: Permite definir una familia de algoritmos, encapsular cada uno de ello
 Ejemplo: Un sistema de cálculo de tarifas de envío donde el método de cálculo puede variar según la ubicación o el peso del paquete.
 Uso en casos reales: Se utiliza en motores de recomendación, donde diferentes algoritmos pueden aplicarse según las preferencias del usuario.
 
+
+![strategy](https://github.com/user-attachments/assets/303777b5-9949-4d7e-9cd2-c70474258acc)
+
+
+
 **5. Patrón Fachada (Facade)**
 
 Concepto: Proporciona una interfaz simplificada a un conjunto complejo de interfaces en un sistema. Es útil para hacer más fácil de usar un sistema complejo o enredado.
