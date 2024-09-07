@@ -1,9 +1,2 @@
 
-_> Corp
-_> Corporación Universitaria Iberoamericana_
-_> Arquitectura de Software  _
-_> Programa de Ingeniería de Software _oración Universitaria Iberoamericana_
-_> Arquitectura de Software  _
-_> Programa de Ingeniería de Software _
-
-![Logo_IBERO](https://github.com/user-attachments/assets/6b6ab049-67cf-498b-b910-e31e01c3ea77)
+![Logo_IBERO](https://github.com/user-attachments/assets/80d89c9c-81bb-4124-95f9-19176cf65fd2)
