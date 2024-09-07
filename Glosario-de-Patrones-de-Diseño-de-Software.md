@@ -34,3 +34,12 @@ Concepto: Proporciona una interfaz simplificada a un conjunto complejo de interf
 
 Ejemplo: Un sistema de reserva de vuelos que tiene varias interfaces para consultar disponibilidad, precios y pagos. La Fachada simplifica todo esto en una sola interfaz para el usuario final.
 Uso en casos reales: Se utiliza en sistemas donde es necesario simplificar la interacción con un subsistema complejo.
+
+**6. Patrón Modelo Vista Controlador (MVC)**
+
+Concepto: Separa presentación e interacción de los datos del sistema, tiene 3 componentes: el componente Modelo que contiene las funciones y datos básicos. La Vista que presenta los datos al usuario y el componente Controlador que maneja la entrada del usuario (teclas oprimidas, clics del mouse. )y pasa estas interacciones a Vista y Modelo. 
+
+Ejemplo: Se requiere desarrollar un sistema de administración de usuarios básico, es un prototipo inicial y esta propenso a cambios, aun no están definidas las ventanas con las que se van a trabajar y aun requiere mayor información, por lo que mas adelante requiere migrar a otra base de datos.
+Uso en casos reales: Se usa cuando existen múltiples formas de interactuar con los datos. Cuando se desconocen requerimientos finales. Ejm: Aplicaciones web, aplicaciones móviles. 
+
+![image](https://github.com/user-attachments/assets/75526fec-4681-4565-aa18-3ccdfb350ddc)
