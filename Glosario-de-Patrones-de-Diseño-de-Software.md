@@ -1,4 +1,4 @@
-# ## ### **Glosario de Patrones de Diseño de Software!**
+**Glosario de Patrones de Diseño de Software!**
 
 **1. Patrón Singleton**
 
@@ -6,6 +6,10 @@ Concepto: El patrón Singleton asegura que una clase tenga solo una instancia y 
 
 Ejemplo: Una clase de configuración que carga los valores al inicio de la aplicación y los mantiene disponibles en toda la ejecución. Al usar Singleton, se garantiza que la configuración se cargue una sola vez y se reutilice.
 Uso en casos reales: Se utiliza en la creación de conexiones a bases de datos donde tener múltiples instancias podría causar problemas de consistencia.
+
+![sigleton](https://github.com/user-attachments/assets/5feddff4-fca6-46a7-bb0b-189e8a75969d)
+
+
 
 **2. Patrón Observador (Observer)**
 
