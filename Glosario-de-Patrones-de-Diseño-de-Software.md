@@ -1,4 +1,4 @@
-**Glosario de Patrones de Diseño de Software!**
+# ## ### **Glosario de Patrones de Diseño de Software!**
 
 **1. Patrón Singleton**
 
