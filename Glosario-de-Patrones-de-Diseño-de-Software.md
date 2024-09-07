@@ -18,6 +18,9 @@ Concepto: El patrón Observador define una relación de dependencia uno a muchos
 Ejemplo: Un sistema de notificaciones donde varios usuarios están suscritos a cambios en una aplicación. Si ocurre una actualización, todos los usuarios suscritos recibirán una notificación.
 Uso en casos reales: Se utiliza en sistemas de suscripción, como las notificaciones de cambios en redes sociales.
 
+![observad](https://github.com/user-attachments/assets/cbaf47f8-c6b2-4a99-beba-60aa01b803e6)
+
+
 **3. Patrón Decorador (Decorator)**
 
 Concepto: Permite añadir funcionalidad adicional a un objeto de forma dinámica sin modificar su estructura. Es útil para extender las capacidades de clases existentes sin alterar su código.
