@@ -1,5 +1,5 @@
-**__* Sommerville, I. (2005). Ingeniería del software. Pearson educación.
+* _Sommerville, I. (2005). Ingeniería del software. Pearson educación._
 
-**__* Arias, Á., & Durango, A. (2016). Ingeniería y Arquitectura del Software: 2ª Edición. IT campus Academy
+*  _Arias, Á., & Durango, A. (2016). Ingeniería y Arquitectura del Software: 2ª Edición. IT campus Academy_
 
-**__* Capsula formativa 1, Los 10 patrones de arquitectura más usados. Estrategia de Aprendizaje 1, Corporación Universitaria Iberoamericana.
+*  _Capsula formativa 1, Los 10 patrones de arquitectura más usados. Estrategia de Aprendizaje 1, Corporación Universitaria Iberoamericana._
